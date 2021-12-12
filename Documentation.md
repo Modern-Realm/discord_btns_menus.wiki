@@ -64,6 +64,8 @@ if __name__ == "__main__":
 # Buttons
 ## Single Button
 
+Search: <input type="text" id="fname" name="fname">
+
 <hr/>
 
 # DropMenus
