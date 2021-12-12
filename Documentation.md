@@ -60,3 +60,15 @@ if __name__ == "__main__":
 ```
 
 <hr/>
+
+# Buttons
+
+<hr/>
+
+# DropMenus
+
+<hr/>
+
+# Combinations
+
+<hr/>
