@@ -1,4 +1,4 @@
-## Installation
+# Installation
 
 Python 3.6 or higher is required !
 
@@ -22,7 +22,7 @@ Make sure to install <a href="https://pypi.org/project/py-cord/">
 
 <hr/>
 
-## Upgrading Package/ Module
+# Upgrading Package/ Module
 
 ```shell
 # Linux/macOS
