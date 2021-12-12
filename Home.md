@@ -14,10 +14,7 @@ A responsive package for Buttons, DropMenus and Combinations
 
 <hr/>
 
-# Features:
-
-<hr/>
-
+# Features
   1. Buttons
 
   2. DropMenus
