@@ -1,6 +1,6 @@
-# Package Name: <a href='https://pypi.org/project/pycord-btns-menus/'> pycord-btns-menus </a>
+<h1> Package Name: <a href='https://pypi.org/project/pycord-btns-menus/'> pycord-btns-menus </a> </h1>
 
-#### A responsive package for Buttons, DropMenus and Combinations
+<h4> A responsive package for Buttons, DropMenus and Combinations </h4>
 
 ##### • This module makes the process a lot easier !
 
