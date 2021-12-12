@@ -62,6 +62,7 @@ if __name__ == "__main__":
 <hr/>
 
 # Buttons
+## Single Button
 
 <hr/>
 
