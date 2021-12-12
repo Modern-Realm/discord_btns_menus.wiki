@@ -49,8 +49,8 @@ async def test(ctx):
     user = ctx.author
 
     btn1 = SButton(label="Hello", response="Hello have a nice day !")
-
     view_ = Button(user, btn1).view()
+
     await ctx.send("click here !", view=view_)
 
 
