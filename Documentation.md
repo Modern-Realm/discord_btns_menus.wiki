@@ -39,7 +39,7 @@ Make sure to install <a href="https://pypi.org/project/py-cord/">
 
 <hr/>
 
-# Sample Usage
+# Quick Start
 
 Create a file with '.py ' extension, Like: <u> **main.py** </u>
 
