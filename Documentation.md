@@ -22,23 +22,6 @@ Make sure to install <a href="https://pypi.org/project/py-cord/">
 
 <hr/>
 
-# Upgrading Package/ Module
-
-```shell
-# Linux/macOS
-  python3 -m pip install pycord-btns-menus --upgrade
-
-# Windows
-  # Method-1:
-    py -3 -m pip install -U pycord-btns-menus
-    # or
-    python -m pip install pycord-btns-menus --upgrade
-  # Method-2:
-    pip install pycord-btns-menus --upgrade
-```
-
-<hr/>
-
 # Quick Start
 
 Create a file with '.py ' extension, Like: <u> **main.py** </u>
