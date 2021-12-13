@@ -15,10 +15,10 @@ A responsive package for Buttons, DropMenus and Combinations
 <hr/>
 
 # Features
-  1. Buttons
+  <li> Buttons </li>
 
-  2. DropMenus
+  <li> DropMenus </li>
 
-  3. Combinations (Usage of both Buttons & DropMenus)
+  <li> Combinations (Usage of both Buttons & DropMenus) </li>
 
 <hr/>
